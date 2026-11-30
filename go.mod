@@ -1,4 +1,4 @@
-module github.com/Velocidex/go-vhdx
+module github.com/valencesec/go-vhdx
 
 go 1.22.2
 

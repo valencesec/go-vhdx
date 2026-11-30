@@ -28,7 +28,7 @@ func (self *Bat) GetFileOffset(block int) uint64 {
 	// chunk.
 	element_index := uint64(block) + uint64(block)/self.EntriesPerChunk
 
-	if element_index > self.TotalNumberOfEntries {
+	if element_index >= self.TotalNumberOfEntries {
 		return 0
 	}
 

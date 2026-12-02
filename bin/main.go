@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/Velocidex/go-vhdx/parser"
+	"github.com/valencesec/go-vhdx/parser"
 	kingpin "github.com/alecthomas/kingpin/v2"
 )
 

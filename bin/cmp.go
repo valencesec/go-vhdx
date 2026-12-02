@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/Velocidex/go-vhdx/parser"
+	"github.com/valencesec/go-vhdx/parser"
 	"github.com/alecthomas/kingpin/v2"
 	ntfs_parser "www.velocidex.com/golang/go-ntfs/parser"
 )
